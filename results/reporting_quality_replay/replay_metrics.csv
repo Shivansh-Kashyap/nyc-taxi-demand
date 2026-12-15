@@ -1,0 +1,9 @@
+slice,method,zone_hours,busy_zone_hours,alerts,caught,false_alarms,missed,alert_rate_pct,precision_pct,recall_pct
+All recorded outcomes,Existing fallback,14880,682,1488,273,1215,409,10.0,18.346774193548388,40.02932551319648
+All recorded outcomes,Vendor-aware fallback,14880,682,1488,270,1218,412,10.0,18.14516129032258,39.589442815249264
+"All, excluding flagged outcomes",Existing fallback,14838,680,1484,272,1212,408,10.001347890551287,18.328840970350406,40.0
+"All, excluding flagged outcomes",Vendor-aware fallback,14838,680,1485,270,1215,410,10.008087343307723,18.181818181818183,39.705882352941174
+"Changed queues, recorded outcomes",Existing fallback,340,5,34,3,31,2,10.0,8.823529411764707,60.0
+"Changed queues, recorded outcomes",Vendor-aware fallback,340,5,34,0,34,5,10.0,0.0,0.0
+"Changed queues, excluding flagged outcomes",Existing fallback,329,4,32,2,30,2,9.72644376899696,6.25,50.0
+"Changed queues, excluding flagged outcomes",Vendor-aware fallback,329,4,33,0,33,4,10.030395136778116,0.0,0.0

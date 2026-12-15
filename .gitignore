@@ -1,0 +1,5 @@
+/data/
+/.packages/
+/.matplotlib/
+.venv/
+__pycache__/

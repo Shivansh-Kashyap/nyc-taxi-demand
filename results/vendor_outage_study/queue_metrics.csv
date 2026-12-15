@@ -1,0 +1,13 @@
+vendor_id,slice,method,zone_hours,reviews,caught,false_alarms,missed
+1,All February,"Existing policy, original feed",13440,1344,229,1115,328
+1,All February,Existing fallback,13440,1344,225,1119,332
+1,All February,Vendor-aware fallback,13440,1308,227,1081,330
+1,Exposed hours,"Existing policy, original feed",1180,118,10,108,6
+1,Exposed hours,Existing fallback,1180,118,6,112,10
+1,Exposed hours,Vendor-aware fallback,1180,82,8,74,8
+2,All February,"Existing policy, original feed",13440,1344,229,1115,328
+2,All February,Existing fallback,13440,1344,224,1120,333
+2,All February,Vendor-aware fallback,13440,1308,227,1081,330
+2,Exposed hours,"Existing policy, original feed",1180,118,10,108,6
+2,Exposed hours,Existing fallback,1180,118,5,113,11
+2,Exposed hours,Vendor-aware fallback,1180,82,8,74,8
